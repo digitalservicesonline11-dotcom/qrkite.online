@@ -1,0 +1,94 @@
+# ==============================================================================
+# QRkite (qrkite.online) .htaccess for Hostinger - SEO v2 (2026-11-27)
+# Pages are static .html files served WITHOUT the extension:
+#   /wifi-qr-code-generator -> wifi-qr-code-generator.html
+#   /articles/wifi-qr-safety -> articles/wifi-qr-safety.html
+# ==============================================================================
+
+Options -Indexes
+DirectoryIndex index.html
+ErrorDocument 404 /404.html
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
+
+  # 1. Force HTTPS (unchanged from the previous working rule)
+  RewriteCond %{HTTPS} off
+  RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+  # 2. One host only: www -> bare domain
+  RewriteCond %{HTTP_HOST} ^www\.qrkite\.online$ [NC]
+  RewriteRule ^(.*)$ https://qrkite.online/$1 [L,R=301]
+
+  # 3. Never expose build/deploy folders
+  RewriteRule ^(\.builds|\.git)(/|$) - [R=404,L]
+
+  # 4. Serve Markdown (llms.txt) to agents that ask for text/markdown on the home page
+  RewriteCond %{HTTP_ACCEPT} text/markdown [NC]
+  RewriteCond %{REQUEST_URI} ^/$
+  RewriteRule ^$ /llms.txt [T=text/markdown;charset=UTF-8,L]
+
+  # 5. Old /articles index -> blog
+  RewriteRule ^articles/?$ /qrblog [R=301,L]
+
+  # 6. /page.html -> /page (301), except index.html and 404.html
+  RewriteCond %{THE_REQUEST} \s/+(.+?)\.html[\s?] [NC]
+  RewriteCond %{REQUEST_URI} !^/(index|404)\.html$ [NC]
+  RewriteRule ^ /%1 [R=301,L,NE]
+  RewriteRule ^index\.html$ / [R=301,L]
+
+  # 7. Real HTTP 404 for missing static files
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_URI} \.(xml|txt|json|png|jpg|jpeg|gif|svg|webp|ico|css|js|map|woff|woff2|ttf|eot)$ [NC]
+  RewriteRule ^ - [R=404,L]
+
+  # 8. Existing real file or directory: serve it
+  RewriteCond %{REQUEST_FILENAME} -f [OR]
+  RewriteCond %{REQUEST_FILENAME} -d
+  RewriteRule ^ - [L]
+
+  # 9. Extensionless URL -> matching .html file
+  RewriteCond %{DOCUMENT_ROOT}/$1.html -f
+  RewriteRule ^(.+?)/?$ $1.html [L]
+
+  # 10. Anything else is a real 404 (served by /404.html)
+  RewriteRule ^ - [R=404,L]
+</IfModule>
+
+# Compression
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/plain text/css text/xml application/xml application/json application/javascript text/javascript image/svg+xml
+</IfModule>
+
+# Headers
+<IfModule mod_headers.c>
+  # Advertise llms.txt (RFC 8288 Link header)
+  Header always set Link "</llms.txt>; rel=\"alternate\"; type=\"text/markdown\"; title=\"LLMs.txt\""
+
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Permissions-Policy "geolocation=(), microphone=(), camera=()"
+  Header always set Strict-Transport-Security "max-age=31536000"
+</IfModule>
+
+# Browser caching
+# NOTE: /assets/index-qk4.js is not content-hashed. When you change that file again,
+# rename it (qk4, qk5...) and update the <script> tag in every HTML file.
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresDefault "access plus 1 month"
+  ExpiresByType text/html "access plus 0 seconds"
+  ExpiresByType application/json "access plus 0 seconds"
+  ExpiresByType text/xml "access plus 1 hour"
+  ExpiresByType application/xml "access plus 1 hour"
+  ExpiresByType text/plain "access plus 1 hour"
+  ExpiresByType text/css "access plus 1 year"
+  ExpiresByType application/javascript "access plus 1 year"
+  ExpiresByType text/javascript "access plus 1 year"
+  ExpiresByType image/svg+xml "access plus 1 year"
+  ExpiresByType image/webp "access plus 1 year"
+  ExpiresByType image/png "access plus 1 year"
+  ExpiresByType font/woff2 "access plus 1 year"
+</IfModule>

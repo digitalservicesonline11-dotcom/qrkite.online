@@ -1,0 +1,46 @@
+# QRkite
+
+- https://qrkite.online/articles/wifi-qr-code-printable-card
+- https://qrkite.online/articles/wifi-qr-code-hidden-network
+- https://qrkite.online/articles/qr-code-with-logo-generator
+
+> Free online QR code generator for links, WiFi networks and restaurant menus. Codes are static (they never expire), are built in the visitor's browser, and need no account.
+
+## Tools
+- [QR Code Generator](https://qrkite.online/): Custom static QR codes for links and text, with colors, frames and an optional logo; PNG and PDF export.
+- [WiFi QR Code Generator](https://qrkite.online/wifi-qr-code-generator): QR codes that let guests join a WPA/WPA2/WPA3 or open WiFi network without typing the password.
+- [Restaurant Menu QR Code Generator](https://qrkite.online/menu-qr-code-generator): Contactless table codes that open an online menu or PDF.
+
+## Guides
+- [What Is a QR Code and How Does It Work?](https://qrkite.online/articles/what-is-a-qr-code): Learn everything you need to know about QR codes, how they work, and their practical uses.
+- [How to Make a Restaurant Menu QR Code](https://qrkite.online/articles/how-to-make-a-restaurant-menu-qr-code): Step-by-step guide to creating a digital, contactless menu QR code for your restaurant.
+- [Static vs Dynamic QR Codes: Which Should You Choose?](https://qrkite.online/articles/static-vs-dynamic-qr-codes): Discover the key differences between static and dynamic QR codes and which one to choose for your project.
+- [How to Make a WiFi QR Code: Share Network Access](https://qrkite.online/articles/how-to-make-a-wifi-qr-code): Learn how to generate a secure QR code to share your home or business WiFi network easily with guests without typing passwords.
+- [QR Code Design Mistakes to Avoid for Reliable Scans](https://qrkite.online/articles/qr-code-design-mistakes-to-avoid): Avoid critical scannability issues by steering clear of these common custom QR code design errors, contrast mistakes, and inversion problems.
+- [Free vs Paid QR Code Generators: Finding the Right Fit](https://qrkite.online/articles/free-vs-paid-qr-generator): Compare free vs paid QR code generators to find out which option fits your business tracking needs without falling for expiration traps.
+- [QR Code Logo and Error Correction Guide](https://qrkite.online/articles/qr-code-logo-error-correction): Understand QR code error correction levels (Reed-Solomon) and how to safely embed custom brand logos without breaking scannability.
+- [QR Code Print Sizes Guide: Minimum Dimensions](https://qrkite.online/articles/qr-code-print-sizes): A practical guide to the minimum printing sizes, sizing formulas, and scanning distances for custom QR codes on packaging and print media.
+- [QR Menu vs Paper Menu: Pros and Cons Compared](https://qrkite.online/articles/qr-menu-vs-paper-menu): QR menus are cheaper to update, paper menus are easier for guests without phones. Compare cost, speed, accessibility and when a hybrid works best.
+- [vCard QR Codes: Modernizing Digital Business Cards](https://qrkite.online/articles/vcard-qr-code): Learn how to share your digital business card and contact details seamlessly using an optimized vCard QR code on your printed corporate media.
+- [WiFi QR Code Safety & Security Best Practices](https://qrkite.online/articles/wifi-qr-safety): Is sharing your WiFi network via a QR code safe? Learn the best cybersecurity practices to protect your data and prevent security breaches.
+- [How to Make a QR Code for Business Cards](https://qrkite.online/articles/how-to-make-a-qr-code-for-business-card): Upgrade your print media by learning how to generate and add clean, scannability-optimized QR codes onto physical corporate business cards.
+- [QR Codes for Event Registration and Ticketing](https://qrkite.online/articles/qr-code-for-event-registration): Discover how to streamline guest check-ins, automate ticket confirmations, and maximize event attendance using registration QR codes.
+- [QR Code Tracking and Analytics: What You Can Measure](https://qrkite.online/articles/qr-code-tracking-analytics): Discover how to monitor scan counts, geolocation metrics, and user devices using dynamic analytics dashboards to maximize marketing campaign ROI.
+- [QR Code Color Schemes: Design Best Practices](https://qrkite.online/articles/qr-code-color-schemes): Learn how to pick the best color palette choices for high contrast, stunning visuals, and guaranteed scanning reliability across all devices.
+- [QR Code Best Practices: A Complete Deployment Guide](https://qrkite.online/articles/qr-code-best-practices): The definitive roadmap detailing sizing, testing, positioning, and management strategy for deploying highly reliable corporate QR codes.
+- [How to Make a Google Review QR Code (Free, Step by Step)](https://qrkite.online/articles/google-review-qr-code): Create a QR code that opens your Google review form so customers can leave a review in two taps. Free, static and never expires.
+- [How to Make a PDF QR Code (Menu, Flyer, Brochure)](https://qrkite.online/articles/pdf-qr-code): A QR code cannot hold a PDF itself. Upload the PDF, copy its link, turn the link into a QR code and keep the link stable. Step-by-step guide.
+- [WiFi QR Code for Airbnb and Guest Rentals](https://qrkite.online/articles/wifi-qr-code-for-airbnb-hosts): Make a WiFi QR code for rental guests: use a guest network, print a laminated card and change the password between seasons.
+
+## Key facts
+- Price: free, no sign-up, no scan limits, codes do not expire (static QR codes).
+- Export: PNG and PDF.
+- Static codes cannot show scan statistics; QRkite does not offer redirect-based dynamic codes.
+- QR code content is generated in the browser. The site also uses Google Analytics, Microsoft Clarity and Google AdSense, described in the privacy and cookie policies.
+- Contact: support@qrkite.online
+
+## About and policies
+- [About QRkite](https://qrkite.online/about)
+- [Privacy Policy](https://qrkite.online/privacy)
+- [Cookie Policy](https://qrkite.online/cookies)
+- [Terms of Service](https://qrkite.online/terms)

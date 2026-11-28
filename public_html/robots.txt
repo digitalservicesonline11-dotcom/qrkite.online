@@ -1,0 +1,50 @@
+# robots.txt for QRkite (https://qrkite.online)
+User-agent: *
+Allow: /
+Disallow: /api/
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+
+# Google AdSense crawler
+User-agent: Mediapartners-Google
+Allow: /
+
+# Search crawlers
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+# AI search / answer / user-requested fetchers
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+# AI training crawlers (policy choice: currently allowed. Change to "Disallow: /" to opt out.)
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://qrkite.online/sitemap.xml

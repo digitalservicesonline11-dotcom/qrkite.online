@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="16" fill="#0e7490"/>
+  <!-- Top Left Marker -->
+  <rect x="12" y="12" width="16" height="16" rx="4" fill="white"/>
+  <rect x="15" y="15" width="10" height="10" rx="2" fill="#0e7490"/>
+  <rect x="17" y="17" width="6" height="6" rx="1" fill="white"/>
+  
+  <!-- Top Right Marker -->
+  <rect x="36" y="12" width="16" height="16" rx="4" fill="white"/>
+  <rect x="39" y="15" width="10" height="10" rx="2" fill="#0e7490"/>
+  <rect x="41" y="17" width="6" height="6" rx="1" fill="white"/>
+
+  <!-- Bottom Left Marker -->
+  <rect x="12" y="36" width="16" height="16" rx="4" fill="white"/>
+  <rect x="15" y="39" width="10" height="10" rx="2" fill="#0e7490"/>
+  <rect x="17" y="41" width="6" height="6" rx="1" fill="white"/>
+
+  <!-- Stylized Accent / Kite dot in bottom right -->
+  <rect x="36" y="36" width="7" height="7" rx="2" fill="#f59e0b"/>
+  <rect x="45" y="36" width="7" height="7" rx="2" fill="white"/>
+  <rect x="36" y="45" width="7" height="7" rx="2" fill="white"/>
+  <rect x="45" y="45" width="7" height="7" rx="2" fill="#f59e0b"/>
+</svg>

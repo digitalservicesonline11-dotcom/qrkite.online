@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Google Consent Mode v2 Default Signals (Must precede gtag.js) -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      var storedConsent = null;
+      try {
+        storedConsent = localStorage.getItem('qrkite.google.consent');
+      } catch (e) {}
+      if (storedConsent === 'granted' || storedConsent === 'denied') {
+        gtag('consent', 'default', {
+          'ad_storage': storedConsent,
+          'ad_user_data': storedConsent,
+          'ad_personalization': storedConsent,
+          'analytics_storage': storedConsent,
+          'wait_for_update': 500
+        });
+      } else {
+        gtag('consent', 'default', {
+          'ad_storage': 'denied',
+          'ad_user_data': 'denied',
+          'ad_personalization': 'denied',
+          'analytics_storage': 'denied',
+          'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IS','IE','IT','LV','LI','LT','LU','MT','NL','NO','PL','PT','RO','SK','SI','ES','SE','GB','CH'],
+          'wait_for_update': 500
+        });
+        gtag('consent', 'default', {
+          'ad_storage': 'granted',
+          'ad_user_data': 'granted',
+          'ad_personalization': 'granted',
+          'analytics_storage': 'granted',
+          'wait_for_update': 500
+        });
+      }
+    </script>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-93KHTPFD1Y"></script>
+    <script>
+      gtag('js', new Date());
+      gtag('config', 'G-93KHTPFD1Y', {
+        send_page_view: true
+      });
+    </script>
+    <!-- Microsoft Clarity -->
+    <script type="text/javascript">
+      (function(c,l,a,r,i,t,y){
+          c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+          t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+          y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+      })(window, document, "clarity", "script", "ylacd868rs");
+    </script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>QR Code Print Sizes Guide: Minimum Dimensions — QRkite</title>
+    <meta name="description" content="A practical guide to the minimum printing sizes, sizing formulas, and scanning distances for custom QR codes on packaging and print media." />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <link rel="canonical" href="https://qrkite.online/articles/qr-code-print-sizes" />
+    <meta property="og:title" content="QR Code Print Sizes Guide: Minimum Dimensions — QRkite" />
+    <meta property="og:description" content="A practical guide to the minimum printing sizes, sizing formulas, and scanning distances for custom QR codes on packaging and print media." />
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://qrkite.online/articles/qr-code-print-sizes" />
+    <meta property="og:site_name" content="QRkite" />
+    <meta property="og:image" content="https://qrkite.online/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="QRkite free QR code generator" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="QR Code Print Sizes Guide: Minimum Dimensions — QRkite" />
+    <meta name="twitter:description" content="A practical guide to the minimum printing sizes, sizing formulas, and scanning distances for custom QR codes on packaging and print media." />
+    <meta name="twitter:image" content="https://qrkite.online/og-image.png" />
+    <meta name="theme-color" content="#18181b" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="alternate" type="text/markdown" href="/llms.txt" title="LLMs.txt" />
+    <!-- Ensure window.fetch is writable and configurable -->
+    <script>
+      (function() {
+        try {
+          var win = typeof window !== 'undefined' ? window : (typeof globalThis !== 'undefined' ? globalThis : null);
+          if (!win) return;
+          var currentFetch = win.fetch;
+          if (typeof Window !== 'undefined' && Window.prototype) {
+            try {
+              var protoDesc = Object.getOwnPropertyDescriptor(Window.prototype, 'fetch');
+              if (!protoDesc || protoDesc.set === undefined) {
+                Object.defineProperty(Window.prototype, 'fetch', {
+                  get: function() { return currentFetch; },
+                  set: function(fn) { currentFetch = fn; },
+                  configurable: true,
+                  enumerable: true
+                });
+              }
+            } catch (e) {}
+          }
+          try {
+            Object.defineProperty(win, 'fetch', {
+              get: function() { return currentFetch; },
+              set: function(fn) { currentFetch = fn; },
+              configurable: true,
+              enumerable: true
+            });
+          } catch (e) {
+            try {
+              win.fetch = currentFetch;
+            } catch (err) {}
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <!-- Google AdSense Verification & Auto Ads -->
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6957684592641594" crossorigin="anonymous"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,400&display=swap" rel="stylesheet">
+    <script type="module" crossorigin src="/assets/index-qk4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CeLapu6i.css">
+    <script type="application/ld+json" id="seo-schema-ld">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "@id": "https://qrkite.online/articles/qr-code-print-sizes#article",
+    "headline": "QR Code Print Sizes Guide: Minimum Dimensions",
+    "description": "A practical guide to the minimum printing sizes, sizing formulas, and scanning distances for custom QR codes on packaging and print media.",
+    "datePublished": "2026-09-17",
+    "dateModified": "2026-11-27",
+    "image": "https://qrkite.online/og-image.png",
+    "inLanguage": "en",
+    "mainEntityOfPage": "https://qrkite.online/articles/qr-code-print-sizes",
+    "author": {
+      "@id": "https://qrkite.online/#organization"
+    },
+    "publisher": {
+      "@id": "https://qrkite.online/#organization"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://qrkite.online/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "QR Blog",
+        "item": "https://qrkite.online/qrblog"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "QR Code Print Sizes Guide: Minimum Dimensions",
+        "item": "https://qrkite.online/articles/qr-code-print-sizes"
+      }
+    ]
+  }
+]
+</script>
+  </head>
+  <body>
+    <div id="root">
+<div style="max-width:860px;margin:0 auto;padding:20px;font-family:system-ui,sans-serif;line-height:1.65"><header><p><a href="/">QRkite</a></p><nav aria-label="Main"><a href="/">QR Code Generator</a> | <a href="/wifi-qr-code-generator">WiFi QR Code Generator</a> | <a href="/menu-qr-code-generator">Restaurant Menu QR Generator</a> | <a href="/qrblog">QR Guides &amp; Blog</a></nav></header><nav aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/qrblog">QR Blog</a> / QR Code Print Sizes Guide: Minimum Dimensions</nav>
+<main>
+<article>
+<h1>QR Code Print Sizes Guide: Minimum Dimensions</h1>
+<p>Printing &middot; 3 min read &middot; Updated 2026-11-27</p>
+<h2>Quick answer</h2><p>As a rule of thumb, print a QR code at least one tenth as wide as the distance it is scanned from: about 1.5 inches (4 cm) on a table tent read at 15 inches, and about 7 inches (18 cm) on a poster read from 6 feet. Avoid going below roughly 0.8 inch (2 cm) for short links, and keep a blank margin of at least four modules around the code.</p><h2>Minimum QR code size by scanning distance</h2><p>Using the 10:1 rule (scanning distance divided by ten), these are practical starting points. Always test with a few different phones before printing in bulk.</p><div style="overflow-x:auto"><table style="border-collapse:collapse;width:100%"><thead><tr><th style="border:1px solid #bbb;padding:6px 10px;text-align:left;vertical-align:top" scope="col">Where it is scanned</th><th style="border:1px solid #bbb;padding:6px 10px;text-align:left;vertical-align:top" scope="col">Typical distance</th><th style="border:1px solid #bbb;padding:6px 10px;text-align:left;vertical-align:top" scope="col">Minimum width</th></tr></thead><tbody><tr><th style="border:1px solid #bbb;padding:6px 10px;text-align:left;vertical-align:top" scope="row">Business card or flyer</th><td style="border:1px solid #bbb;padding:6px 10px;text-align:left;vertical-align:top">10 in (25 cm)</td><td style="border:1px solid #bbb;padding:6px 10px;text-align:left;vertical-align:top">1 in (2.5 cm)</td></tr><tr><th style="border:1px solid #bbb;padding:6px 10px;text-align:left;vertical-align:top" scope="row">Table tent or menu</th><td style="border:1px solid #bbb;padding:6px 10px;text-align:left;vertical-align:top">15 in (40 cm)</td><td style="border:1px solid #bbb;padding:6px 10px;text-align:left;vertical-align:top">1.5 in (4 cm)</td></tr><tr><th style="border:1px solid #bbb;padding:6px 10px;text-align:left;vertical-align:top" scope="row">Counter or window sign</th><td style="border:1px solid #bbb;padding:6px 10px;text-align:left;vertical-align:top">3 ft (90 cm)</td><td style="border:1px solid #bbb;padding:6px 10px;text-align:left;vertical-align:top">3.6 in (9 cm)</td></tr><tr><th style="border:1px solid #bbb;padding:6px 10px;text-align:left;vertical-align:top" scope="row">Wall poster</th><td style="border:1px solid #bbb;padding:6px 10px;text-align:left;vertical-align:top">6 ft (1.8 m)</td><td style="border:1px solid #bbb;padding:6px 10px;text-align:left;vertical-align:top">7.2 in (18 cm)</td></tr><tr><th style="border:1px solid #bbb;padding:6px 10px;text-align:left;vertical-align:top" scope="row">Large banner or storefront</th><td style="border:1px solid #bbb;padding:6px 10px;text-align:left;vertical-align:top">10 ft (3 m)</td><td style="border:1px solid #bbb;padding:6px 10px;text-align:left;vertical-align:top">12 in (30 cm)</td></tr></tbody></table></div><h2>Overview</h2><p>When transitioning a digital matrix design from a computer screen to physical print media, selecting the correct production dimensions is critical. Printing a code too small can make it impossible for smartphone cameras to focus on and resolve individual data pixels. To prevent costly printing errors across packaging, banners, or business stationery, designers must calculate dimensions using standard scanning distance formulas.</p><h2>The Golden Sizing Formula (10:1 Ratio)</h2><p>The universal standard rule for calculating optimal matrix dimensions is the 10:1 distance-to-size ratio formula. This formula states that the minimum width of your physical printed QR code should be roughly one-tenth of the physical distance between the scanning camera lens and the printed surface area.</p><p>For example, if a diner needs to scan a table tent code from a comfortable distance of 20 centimeters away, the physical printed matrix size should be at least 2 centimeters wide. If you are placing a promotional code on an outdoor billboard meant to be scanned from a distance of 10 meters, the matrix layout needs to be scaled up to a massive 1 meter wide to remain scannable for consumers.</p><h2>Absolute Minimum Dimensions for Small Packaging</h2><p>While the 10:1 sizing formula offers a reliable guide for open-air marketing media, retail labels and small product containers often run into strict space limitations. Even at very close scanning distances, smartphone camera hardware hits physical macro-focus limitations that prevent them from resolving microscopic patterns.</p><p>Because of these hardware constraints, you should adhere to these absolute printing minimums:</p><p>Standard Links: For simple, short URLs, the absolute minimum recommended physical size is 2.0 x 2.0 centimeters (0.8 x 0.8 inches).</p><p>High-Density Formats: For data-dense static matrices containing long texts, custom design frames, or high error correction profiles, increase the minimum print size to at least 3.0 x 3.0 centimeters (1.2 x 1.2 inches).</p><h2>Choosing the Right File Format for Production</h2><p>Sizing is only half the battle; maintaining razor-sharp print clarity is equally vital. Never export your final graphic templates as low-resolution raster formats like compressed JPEG files for commercial print layouts. When compressed images are enlarged to fit posters or labels, their pixel edges blur and become fuzzy, which can completely scramble scanning accuracy.</p><p>Instead, always export your finalized layout templates using crisp vector formats such as SVG, EPS, or PDF. Vector files handle scaling mathematically, keeping every single square module and positional eye perfectly sharp and infinitely scalable from small product stickers all the way up to warehouse building wraps.</p>
+</article>
+<h2>Related guides</h2><ul><li><a href="/articles/qr-code-best-practices">QR Code Best Practices: A Complete Deployment Guide</a></li><li><a href="/articles/how-to-make-a-qr-code-for-business-card">How to Make a QR Code for Business Cards</a></li><li><a href="/articles/vcard-qr-code">vCard QR Codes: Modernizing Digital Business Cards</a></li></ul>
+<p>Ready to make one? Use the free <a href="/">QR code generator</a>, the <a href="/wifi-qr-code-generator">WiFi QR code generator</a> or the <a href="/menu-qr-code-generator">restaurant menu QR code generator</a>.</p>
+</main>
+<footer><nav aria-label="Footer"><a href="/about">About</a> | <a href="/privacy">Privacy Policy</a> | <a href="/cookies">Cookie Policy</a> | <a href="/terms">Terms of Service</a> | <a href="mailto:support@qrkite.online">Contact: support@qrkite.online</a></nav><p>&copy; 2026 QRkite</p></footer>
+</div>
+    </div>
+
+  </body>
+</html>

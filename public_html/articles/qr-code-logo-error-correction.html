@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Google Consent Mode v2 Default Signals (Must precede gtag.js) -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      var storedConsent = null;
+      try {
+        storedConsent = localStorage.getItem('qrkite.google.consent');
+      } catch (e) {}
+      if (storedConsent === 'granted' || storedConsent === 'denied') {
+        gtag('consent', 'default', {
+          'ad_storage': storedConsent,
+          'ad_user_data': storedConsent,
+          'ad_personalization': storedConsent,
+          'analytics_storage': storedConsent,
+          'wait_for_update': 500
+        });
+      } else {
+        gtag('consent', 'default', {
+          'ad_storage': 'denied',
+          'ad_user_data': 'denied',
+          'ad_personalization': 'denied',
+          'analytics_storage': 'denied',
+          'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IS','IE','IT','LV','LI','LT','LU','MT','NL','NO','PL','PT','RO','SK','SI','ES','SE','GB','CH'],
+          'wait_for_update': 500
+        });
+        gtag('consent', 'default', {
+          'ad_storage': 'granted',
+          'ad_user_data': 'granted',
+          'ad_personalization': 'granted',
+          'analytics_storage': 'granted',
+          'wait_for_update': 500
+        });
+      }
+    </script>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-93KHTPFD1Y"></script>
+    <script>
+      gtag('js', new Date());
+      gtag('config', 'G-93KHTPFD1Y', {
+        send_page_view: true
+      });
+    </script>
+    <!-- Microsoft Clarity -->
+    <script type="text/javascript">
+      (function(c,l,a,r,i,t,y){
+          c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+          t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+          y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+      })(window, document, "clarity", "script", "ylacd868rs");
+    </script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>QR Code Logo and Error Correction Guide — QRkite</title>
+    <meta name="description" content="Understand QR code error correction levels (Reed-Solomon) and how to safely embed custom brand logos without breaking scannability." />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <link rel="canonical" href="https://qrkite.online/articles/qr-code-logo-error-correction" />
+    <meta property="og:title" content="QR Code Logo and Error Correction Guide — QRkite" />
+    <meta property="og:description" content="Understand QR code error correction levels (Reed-Solomon) and how to safely embed custom brand logos without breaking scannability." />
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://qrkite.online/articles/qr-code-logo-error-correction" />
+    <meta property="og:site_name" content="QRkite" />
+    <meta property="og:image" content="https://qrkite.online/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="QRkite free QR code generator" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="QR Code Logo and Error Correction Guide — QRkite" />
+    <meta name="twitter:description" content="Understand QR code error correction levels (Reed-Solomon) and how to safely embed custom brand logos without breaking scannability." />
+    <meta name="twitter:image" content="https://qrkite.online/og-image.png" />
+    <meta name="theme-color" content="#18181b" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="alternate" type="text/markdown" href="/llms.txt" title="LLMs.txt" />
+    <!-- Ensure window.fetch is writable and configurable -->
+    <script>
+      (function() {
+        try {
+          var win = typeof window !== 'undefined' ? window : (typeof globalThis !== 'undefined' ? globalThis : null);
+          if (!win) return;
+          var currentFetch = win.fetch;
+          if (typeof Window !== 'undefined' && Window.prototype) {
+            try {
+              var protoDesc = Object.getOwnPropertyDescriptor(Window.prototype, 'fetch');
+              if (!protoDesc || protoDesc.set === undefined) {
+                Object.defineProperty(Window.prototype, 'fetch', {
+                  get: function() { return currentFetch; },
+                  set: function(fn) { currentFetch = fn; },
+                  configurable: true,
+                  enumerable: true
+                });
+              }
+            } catch (e) {}
+          }
+          try {
+            Object.defineProperty(win, 'fetch', {
+              get: function() { return currentFetch; },
+              set: function(fn) { currentFetch = fn; },
+              configurable: true,
+              enumerable: true
+            });
+          } catch (e) {
+            try {
+              win.fetch = currentFetch;
+            } catch (err) {}
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <!-- Google AdSense Verification & Auto Ads -->
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6957684592641594" crossorigin="anonymous"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,400&display=swap" rel="stylesheet">
+    <script type="module" crossorigin src="/assets/index-qk4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CeLapu6i.css">
+    <script type="application/ld+json" id="seo-schema-ld">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "@id": "https://qrkite.online/articles/qr-code-logo-error-correction#article",
+    "headline": "QR Code Logo and Error Correction Guide",
+    "description": "Understand QR code error correction levels (Reed-Solomon) and how to safely embed custom brand logos without breaking scannability.",
+    "datePublished": "2026-09-17",
+    "dateModified": "2026-11-27",
+    "image": "https://qrkite.online/og-image.png",
+    "inLanguage": "en",
+    "mainEntityOfPage": "https://qrkite.online/articles/qr-code-logo-error-correction",
+    "author": {
+      "@id": "https://qrkite.online/#organization"
+    },
+    "publisher": {
+      "@id": "https://qrkite.online/#organization"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://qrkite.online/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "QR Blog",
+        "item": "https://qrkite.online/qrblog"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "QR Code Logo and Error Correction Guide",
+        "item": "https://qrkite.online/articles/qr-code-logo-error-correction"
+      }
+    ]
+  }
+]
+</script>
+  </head>
+  <body>
+    <div id="root">
+<div style="max-width:860px;margin:0 auto;padding:20px;font-family:system-ui,sans-serif;line-height:1.65"><header><p><a href="/">QRkite</a></p><nav aria-label="Main"><a href="/">QR Code Generator</a> | <a href="/wifi-qr-code-generator">WiFi QR Code Generator</a> | <a href="/menu-qr-code-generator">Restaurant Menu QR Generator</a> | <a href="/qrblog">QR Guides &amp; Blog</a></nav></header><nav aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/qrblog">QR Blog</a> / QR Code Logo and Error Correction Guide</nav>
+<main>
+<article>
+<h1>QR Code Logo and Error Correction Guide</h1>
+<p>Tech &middot; 3 min read &middot; Updated 2026-11-27</p>
+<h2>Quick answer</h2><p>QR codes have four error-correction levels: L recovers about 7% of damaged data, M about 15%, Q about 25% and H about 30%. Choose Q or H when you add a logo or print on rough surfaces, and M for clean screens and paper. Higher levels make the pattern denser, so keep the content short.</p><h2>The four error-correction levels</h2><p>The percentages come from the QR code standard (ISO/IEC 18004) and describe how much of the code can be unreadable while it still scans.</p><div style="overflow-x:auto"><table style="border-collapse:collapse;width:100%"><thead><tr><th style="border:1px solid #bbb;padding:6px 10px;text-align:left;vertical-align:top" scope="col">Level</th><th style="border:1px solid #bbb;padding:6px 10px;text-align:left;vertical-align:top" scope="col">Recovers about</th><th style="border:1px solid #bbb;padding:6px 10px;text-align:left;vertical-align:top" scope="col">Good for</th></tr></thead><tbody><tr><th style="border:1px solid #bbb;padding:6px 10px;text-align:left;vertical-align:top" scope="row">L (Low)</th><td style="border:1px solid #bbb;padding:6px 10px;text-align:left;vertical-align:top">7%</td><td style="border:1px solid #bbb;padding:6px 10px;text-align:left;vertical-align:top">Clean screens and the shortest possible codes</td></tr><tr><th style="border:1px solid #bbb;padding:6px 10px;text-align:left;vertical-align:top" scope="row">M (Medium)</th><td style="border:1px solid #bbb;padding:6px 10px;text-align:left;vertical-align:top">15%</td><td style="border:1px solid #bbb;padding:6px 10px;text-align:left;vertical-align:top">Everyday paper and print</td></tr><tr><th style="border:1px solid #bbb;padding:6px 10px;text-align:left;vertical-align:top" scope="row">Q (Quartile)</th><td style="border:1px solid #bbb;padding:6px 10px;text-align:left;vertical-align:top">25%</td><td style="border:1px solid #bbb;padding:6px 10px;text-align:left;vertical-align:top">Print that may get scuffed, very small logos</td></tr><tr><th style="border:1px solid #bbb;padding:6px 10px;text-align:left;vertical-align:top" scope="row">H (High)</th><td style="border:1px solid #bbb;padding:6px 10px;text-align:left;vertical-align:top">30%</td><td style="border:1px solid #bbb;padding:6px 10px;text-align:left;vertical-align:top">Logos, outdoor or rough surfaces</td></tr></tbody></table></div><h2>Overview</h2><p>Adding a company logo or brand icon to the center of a QR code is a highly effective way to increase scan rates and build user trust. However, placing an image over a data grid naturally blocks some of the underlying pixel modules. To keep the code completely scannable despite this obstruction, the matrix relies on an integrated math backup infrastructure called Reed-Solomon Error Correction.</p><h2>What is QR Code Error Correction?</h2><p>Error correction is a built-in data redundancy feature that allows scanning engines to successfully read and rebuild a QR code even if part of its surface area is scratched, dirty, torn, or completely covered by a logo file. When you generate a matrix block, the engine creates mathematical backup copies of your data string and distributes them across the grid layout's secondary pixel modules.</p><p>Because these backup data pathways are spread out across the matrix, a smartphone camera doesn't need to read every single square block to extract the full link string. If a portion of the code is blocked or damaged, the decoding software automatically runs the backup math formulas to fill in the missing pieces and launch the target page within milliseconds.</p><h2>The Four Standard Error Correction Levels</h2><p>QR codes support four distinct error correction levels. Each level increases the amount of backup data modules added to the grid:</p><p>Level L (Low): Restores up to 7% of missing or obscured data. This setting creates the cleanest, simplest pixel layouts but leaves very little room for custom graphics.</p><p>Level M (Medium): Restores up to 15% of missing data. This is the universal default setting for standard text links and warehouse asset stickers.</p><p>Level Q (Quartile): Restores up to 25% of missing data. This is the optimal configuration for basic commercial branding designs and medium-sized logos.</p><p>Level H (High): Restores up to 30% of missing data. This setting provides the maximum backup safety margin, making it the industry standard for large centerpiece logos or rugged industrial environments.</p><h2>Best Practices for Adding Logos Safely</h2><p>While configuring your matrix at Level H allows you to block up to nearly a third of the grid squares, you must follow strict design rules to prevent scannability errors. First, always center your logo graphic exactly within the matrix array. The core positioning squares in the three corners must remain completely untouched, as covering any part of those markers will cause scanning hardware to drop the tracking frame instantly.</p><p>Second, remember that as you raise your error correction level from L to H, the grid layout will automatically add rows and columns of backup data pixels to hold the redundancy math. To keep these dense patterns readable for older smartphones, make sure to export your final image assets as high-resolution files (such as vector SVG or crisp PNG layouts). This keeps the individual module blocks sharp and easily readable across all consumer devices.</p>
+</article>
+<h2>Related guides</h2><ul><li><a href="/articles/qr-code-design-mistakes-to-avoid">QR Code Design Mistakes to Avoid for Reliable Scans</a></li><li><a href="/articles/qr-code-color-schemes">QR Code Color Schemes: Design Best Practices</a></li><li><a href="/articles/qr-code-print-sizes">QR Code Print Sizes Guide: Minimum Dimensions</a></li></ul>
+<p>Ready to make one? Use the free <a href="/">QR code generator</a>, the <a href="/wifi-qr-code-generator">WiFi QR code generator</a> or the <a href="/menu-qr-code-generator">restaurant menu QR code generator</a>.</p>
+</main>
+<footer><nav aria-label="Footer"><a href="/about">About</a> | <a href="/privacy">Privacy Policy</a> | <a href="/cookies">Cookie Policy</a> | <a href="/terms">Terms of Service</a> | <a href="mailto:support@qrkite.online">Contact: support@qrkite.online</a></nav><p>&copy; 2026 QRkite</p></footer>
+</div>
+    </div>
+
+  </body>
+</html>
